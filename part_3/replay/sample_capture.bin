@@ -1,0 +1,40 @@
+ª[A] run=11 tick=50
+[B] run=11 tick=51
+[C] run=11 tick=52
+[idle]
+ª[A] run=12 tick=55
+[B] run=12 tick=56
+[C] run=12 tick=57
+[idle]
+ª [A] run=13 tick=60
+[B] run=13 tick=61
+[C] run=13 tick=62
+[idle]
+ª ![A] run=14 tick=65
+[B] run=14 tick=66
+[C] run=14 tick=67
+[idle]
+ª!"[A] run=15 tick=70
+[B] run=15 tick=71
+[C] run=15 tick=72
+[idle]
+ª"#[A] run=16 tick=75
+[B] run=16 tick=76
+[C] run=16 tick=77
+[idle]
+ª#$[A] run=17 tick=80
+[B] run=17 tick=81
+[C] run=17 tick=82
+[idle]
+ª$%[A] run=18 tick=85
+[B] run=18 tick=86
+[C] run=18 tick=87
+[idle]
+ª%&[A] run=19 tick=90
+[B] run=19 tick=91
+[C] run=19 tick=92
+[idle]
+ª&'[A] run=20 tick=95
+[B] run=20 tick=96
+[C] run=20 tick=97
+[idle]

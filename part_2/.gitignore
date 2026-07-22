@@ -1,0 +1,13 @@
+*.o
+*.ko
+*.mod
+*.mod.c
+*.mod.o
+*.symvers
+*.order
+.tmp_versions/
+.*.cmd
+Module.symvers
+modules.order
+
+userspace-test/test_device
